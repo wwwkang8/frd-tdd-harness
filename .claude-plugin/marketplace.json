@@ -1,0 +1,14 @@
+{
+  "name": "kippolio-harness-marketplace",
+  "owner": {
+    "name": "kenaz-kippolio",
+    "url": "https://github.com/wwwkang8/frd-tdd-harness"
+  },
+  "plugins": [
+    {
+      "name": "frd-tdd-harness",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

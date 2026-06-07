@@ -1,0 +1,22 @@
+{
+  "name": "frd-tdd-harness",
+  "version": "0.1.0",
+  "description": "FRD → 테스트 → 개발 → CTO검증 → QA → 통합 파이프라인 하네스. 미션 앵커링(2a)·red-green/자산/테스트잠금 게이트(2b)·slop 사후검증(2c)·체크리스트 종료조건+예산상한(2d)·5에이전트 단방향 배수관(2e)으로 에이전트가 표류·거짓 green·예산소진 없이 FRD 기준대로 구현하게 만든다.",
+  "author": {
+    "name": "wwwkang8",
+    "url": "https://github.com/wwwkang8"
+  },
+  "homepage": "https://github.com/wwwkang8/frd-tdd-harness",
+  "repository": "https://github.com/wwwkang8/frd-tdd-harness",
+  "license": "MIT",
+  "keywords": [
+    "tdd",
+    "frd",
+    "pipeline",
+    "hooks",
+    "agents",
+    "qa",
+    "red-green"
+  ],
+  "hooks": "./hooks/hooks.json"
+}
